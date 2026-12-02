@@ -45,23 +45,25 @@ export function Product({ name, note, store, query, href, image, images, details
     const extra = (images ?? "").split(",").map((s) => s.trim()).filter(Boolean);
     const bullets = (details ?? "").split("|").map((s) => s.trim()).filter(Boolean);
     return (
-      <div className="not-prose overflow-hidden rounded-xl border border-sand bg-white/70 sm:col-span-2 sm:grid sm:grid-cols-2">
-        <div className="bg-white p-3">
-          {image ? (
-            <a href={url} {...shopAttrs} className="relative block aspect-square">
-              <Image src={image} alt={name} fill sizes="(min-width: 640px) 380px, 90vw" className="object-contain" />
-            </a>
-          ) : null}
-          {extra.length ? (
-            <div className="mt-3 grid grid-cols-4 gap-2">
-              {extra.slice(0, 4).map((src, i) => (
-                <a key={src} href={url} {...shopAttrs} className="relative block aspect-square rounded-md border border-sand">
-                  <Image src={src} alt={`${name}, photo ${i + 2}`} fill sizes="90px" className="object-contain p-1" />
-                </a>
-              ))}
-            </div>
-          ) : null}
-        </div>
+      <div className={`not-prose overflow-hidden rounded-xl border border-sand bg-white/70 sm:col-span-2 ${image || extra.length ? "sm:grid sm:grid-cols-2" : ""}`}>
+        {image || extra.length ? (
+          <div className="bg-white p-3">
+            {image ? (
+              <a href={url} {...shopAttrs} className="relative block aspect-square">
+                <Image src={image} alt={name} fill sizes="(min-width: 640px) 380px, 90vw" className="object-contain" />
+              </a>
+            ) : null}
+            {extra.length ? (
+              <div className="mt-3 grid grid-cols-4 gap-2">
+                {extra.slice(0, 4).map((src, i) => (
+                  <a key={src} href={url} {...shopAttrs} className="relative block aspect-square rounded-md border border-sand">
+                    <Image src={src} alt={`${name}, photo ${i + 2}`} fill sizes="90px" className="object-contain p-1" />
+                  </a>
+                ))}
+              </div>
+            ) : null}
+          </div>
+        ) : null}
         <div className="flex flex-col gap-3 p-5">
           {kicker}
           <p className="font-serif text-2xl font-semibold leading-snug text-bark">{name}</p>
