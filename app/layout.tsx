@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: site.locale,
     type: "website",
-    images: [{ url: "/logo.jpg", width: 400, height: 400, alt: `${site.name} logo` }],
+    images: [{ url: "/logo.jpg", width: 800, height: 800, alt: `${site.name} logo` }],
   },
   // Pinterest "claim website" meta tag: <meta name="p:domain_verify" content="...">
   other: pinterestVerify ? { "p:domain_verify": pinterestVerify } : undefined,

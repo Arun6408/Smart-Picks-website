@@ -35,7 +35,6 @@ export default function HomePage() {
           </div>
           <div className="relative mx-auto aspect-square w-full max-w-md">
             <Image
-              // shortcut: the logo doubles as the hero, swap in an AI room photo (public/images/hero-room.jpg) later
               src="/logo.jpg"
               alt={`${site.name} logo`}
               fill
