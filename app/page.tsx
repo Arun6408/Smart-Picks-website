@@ -12,7 +12,7 @@ export default function HomePage() {
       <section className="border-b border-sand/70 bg-linen">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 md:grid-cols-[1.1fr_0.9fr] md:py-20">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-clay">{site.tagline}</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-rust">{site.tagline}</p>
             <h1 className="mt-4 font-serif text-5xl font-semibold leading-[1.05] sm:text-6xl">
               Warm, collected rooms, <em className="font-medium text-rust">picked smart</em>.
             </h1>
@@ -21,7 +21,7 @@ export default function HomePage() {
               picks you can order on Amazon.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/ideas" className="rounded-full bg-bark px-6 py-3 text-sm font-medium text-cream hover:bg-rust">
+              <Link href="/ideas" className="rounded-full bg-bark px-6 py-3 text-sm font-medium text-cream hover:bg-gold hover:text-bark">
                 Browse decor ideas
               </Link>
               <a

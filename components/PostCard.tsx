@@ -19,7 +19,7 @@ export function PostCard({ post }: { post: PostMeta }) {
           />
         </div>
         <div className="p-5">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-clay">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-rust">
             {categories[post.category].title}
           </p>
           <h3 className="mt-2 font-serif text-2xl font-semibold leading-snug text-bark group-hover:text-rust">

@@ -20,7 +20,7 @@ export function Header() {
               {c.title}
             </Link>
           ))}
-          <Link href="/ideas" className="rounded-full bg-bark px-4 py-2 text-cream hover:bg-clay">
+          <Link href="/ideas" className="rounded-full bg-bark px-4 py-2 text-cream hover:bg-gold hover:text-bark">
             All ideas
           </Link>
         </nav>

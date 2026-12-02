@@ -1,18 +1,20 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
-/* Smart Picks boho palette: warm cream, espresso-brown text,
-   terracotta clay accents and deep rust. */
+/* Smart Picks palette: Warm Sand base, Deep Forest text and buttons,
+   Terracotta Clay accents, Golden Hour highlights.
+   clay/gold are decoration only; rust is the darker terracotta that passes AA as text. */
 @theme {
-  --color-cream: #faf4ec;
-  --color-linen: #f3e5d4;
-  --color-sand: #e4ccb0;
-  --color-bark: #3a2a1f;
-  --color-clay: #9c4a2b;
-  --color-clay-light: #f5ddcf;
-  --color-rust: #7f3a1f;
-  --color-ink: #2e2620;
-  --color-muted: #6b5f54;
+  --color-cream: #f2e6d6; /* Warm Sand */
+  --color-linen: #eadbc6;
+  --color-sand: #dcc6aa;
+  --color-bark: #0f3d3a; /* Deep Forest */
+  --color-clay: #e0745e; /* Terracotta Clay */
+  --color-clay-light: #f8dcd4;
+  --color-gold: #f4b13b; /* Golden Hour */
+  --color-rust: #a8472f;
+  --color-ink: #1c2b29;
+  --color-muted: #56625e;
 
   --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;

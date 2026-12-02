@@ -27,8 +27,8 @@ function ShopButton({ url, store, big }: { url: string; store: Store; big?: bool
       {...shopAttrs}
       className={
         big
-          ? "mt-auto flex w-full items-center justify-center gap-2 rounded-full bg-bark px-6 py-3 text-base font-semibold text-cream hover:bg-rust"
-          : "mx-5 mb-5 inline-flex w-fit items-center gap-2 rounded-full bg-bark px-4 py-2 text-sm font-medium text-cream hover:bg-rust"
+          ? "mt-auto flex w-full items-center justify-center gap-2 rounded-full bg-bark px-6 py-3 text-base font-semibold text-cream hover:bg-gold hover:text-bark"
+          : "mx-5 mb-5 inline-flex w-fit items-center gap-2 rounded-full bg-bark px-4 py-2 text-sm font-medium text-cream hover:bg-gold hover:text-bark"
       }
     >
       Shop on {storeLabel[store]} <span aria-hidden>↗</span>
@@ -38,7 +38,7 @@ function ShopButton({ url, store, big }: { url: string; store: Store; big?: bool
 
 export function Product({ name, note, store, query, href, image, images, details, clickref }: ProductProps) {
   const url = shopLink({ store, href, query: query ?? name, clickref });
-  const kicker = <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-clay">Find it on {storeLabel[store]}</p>;
+  const kicker = <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-rust">Find it on {storeLabel[store]}</p>;
 
   // Full-width card: photo gallery, details, big "Shop on Amazon" button. Used once a product has extra photos or details.
   if (images || details) {

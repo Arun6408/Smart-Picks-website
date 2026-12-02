@@ -30,7 +30,7 @@ export default async function CategoryPage({ params }: PageProps<"/category/[cat
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-12">
-      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-clay">Room</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rust">Room</p>
       <h1 className="mt-2 font-serif text-5xl font-semibold">{c.title} decor ideas</h1>
       <p className="mt-3 max-w-2xl text-muted">{c.blurb}</p>
 

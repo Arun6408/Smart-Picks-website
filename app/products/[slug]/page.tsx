@@ -31,7 +31,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
 
   return (
     <article className="mx-auto max-w-4xl px-5 py-12">
-      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-clay">{site.name} pick</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-rust">{site.name} pick</p>
       <h1 className="mt-3 font-serif text-4xl font-semibold leading-tight sm:text-5xl">{p.name}</h1>
       <div className="mt-6">
         <Disclosure />

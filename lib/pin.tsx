@@ -21,12 +21,13 @@ const fontsPromise = Promise.all([
 ]);
 
 const palette = {
-  cream: "#faf4ec",
-  linen: "#f3e5d4",
-  sand: "#e4ccb0",
-  bark: "#3a2a1f",
-  clay: "#9c4a2b",
-  rust: "#7f3a1f",
+  cream: "#f2e6d6",
+  linen: "#eadbc6",
+  sand: "#dcc6aa",
+  bark: "#0f3d3a",
+  clay: "#e0745e",
+  gold: "#f4b13b",
+  rust: "#a8472f",
 };
 
 function splitNumber(title: string): { number: string | null; rest: string } {
@@ -79,7 +80,7 @@ export async function renderPin(slug: string, variant: PinVariant): Promise<Resp
     variant === "3" && number ? (
       // Big-number list design
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
-        <div style={{ fontFamily: "Fraunces", fontSize: 340, lineHeight: 1, color: palette.rust }}>{number}</div>
+        <div style={{ fontFamily: "Fraunces", fontSize: 340, lineHeight: 1, color: dark ? palette.gold : palette.rust }}>{number}</div>
         <div
           style={{ fontFamily: "Fraunces", fontSize: titleSize(rest) + 6, lineHeight: 1.08, color: fg, marginTop: 10 }}
         >

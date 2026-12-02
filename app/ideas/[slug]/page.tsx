@@ -98,7 +98,7 @@ export default async function PostPage({ params }: PageProps<"/ideas/[slug]">) {
         <div className="min-w-0">
           <Link
             href={`/category/${post.category}`}
-            className="text-xs font-semibold uppercase tracking-[0.2em] text-clay hover:text-rust"
+            className="text-xs font-semibold uppercase tracking-[0.2em] text-rust hover:text-bark"
           >
             {categories[post.category].title}
           </Link>
