@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Smart Picks boho palette: warm cream, espresso-brown text,
+   terracotta clay accents and deep rust. */
+@theme {
+  --color-cream: #faf4ec;
+  --color-linen: #f3e5d4;
+  --color-sand: #e4ccb0;
+  --color-bark: #3a2a1f;
+  --color-clay: #9c4a2b;
+  --color-clay-light: #f5ddcf;
+  --color-rust: #7f3a1f;
+  --color-ink: #2e2620;
+  --color-muted: #6b5f54;
+
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  color: var(--color-bark);
+  letter-spacing: -0.01em;
+}
+
+/* Long-form post styling on top of @tailwindcss/typography */
+.prose-cozy {
+  --tw-prose-body: var(--color-ink);
+  --tw-prose-headings: var(--color-bark);
+  --tw-prose-links: var(--color-rust);
+  --tw-prose-bold: var(--color-bark);
+  --tw-prose-bullets: var(--color-clay);
+  --tw-prose-counters: var(--color-clay);
+  --tw-prose-quotes: var(--color-bark);
+  --tw-prose-quote-borders: var(--color-sand);
+  --tw-prose-hr: var(--color-sand);
+}
+
+.prose-cozy h2 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin-top: 2.6em;
+}
+
+.prose-cozy h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.45rem;
+}
+
+.prose-cozy a {
+  text-underline-offset: 3px;
+}
